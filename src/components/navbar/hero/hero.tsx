@@ -35,7 +35,10 @@ const Hero = () => {
         loop
       />
 
-      <button className="text-white bg-blue-600 py-2 px-8 rounded">Buy</button>
+     <button className="text-white bg-white/20 backdrop-blur-md border border-white/30 py-2 px-8 rounded-lg hover:bg-white/30 transition">
+  Buy
+</button>
+
     
     </section>
   );
